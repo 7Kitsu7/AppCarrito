@@ -1,0 +1,22 @@
+.text-success {
+  color: var(--ion-color-success);
+}
+
+.text-danger {
+  color: var(--ion-color-danger);
+}
+
+ion-thumbnail {
+  --size: 60px;
+  
+  img {
+    border-radius: 8px;
+    object-fit: cover;
+  }
+}
+
+ion-item {
+  --padding-start: 16px;
+  --padding-end: 16px;
+  --inner-padding-end: 8px;
+}
